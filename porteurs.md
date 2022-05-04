@@ -2,7 +2,7 @@
 |---------------------------|--------------------|-------------|------------|
 | Arguénolé, le mulet       | Selles             | 130         | 1200       |
 | Argenaimarre, la costaude | Matières premières |             |            |
-|                           |                    |             |            |
+| Argenbon                  | Bouffe             | 280         | 830        |
 
 Poids avec deux chiffres significatifs.
 
