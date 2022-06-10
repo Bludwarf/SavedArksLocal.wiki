@@ -7,3 +7,5 @@
 Poids avec deux chiffres significatifs.
 
 Générateur de tableau Markdown : https://www.tablesgenerator.com/markdown_tables
+
+Outil : [ARK Smart Breeding](https://github.com/cadon/ARKStatsExtractor)
